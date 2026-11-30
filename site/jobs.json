@@ -32158,8 +32158,8 @@
   },
   "freshness_policy": {
     "policy": "0_to_48_hours_only",
-    "evaluated_at": "2026-11-30T08:33:25.316175+00:00",
-    "cutoff": "2026-11-28T08:33:25.316175+00:00"
+    "evaluated_at": "2026-11-30T08:33:45.656368+00:00",
+    "cutoff": "2026-11-28T08:33:45.656368+00:00"
   },
   "coverage_scope": "All configured phases were attempted in order; see explicit source gaps. No new shortlist was published before the attempt pass finished.",
   "note": "Keyword and title rules are not personalized resume matching. Availability remains unverified unless independently established.",
