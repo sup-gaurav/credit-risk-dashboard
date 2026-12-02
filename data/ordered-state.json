@@ -3,7 +3,7 @@
   "started_at": "2026-11-15T06:42:09.145565+00:00",
   "phase": 0,
   "query_index": 98,
-  "offset": 75,
+  "offset": 100,
   "employer_index": 100,
   "items": {
     "https://www.linkedin.com/jobs/view/4472946386": {
@@ -430774,6 +430774,1142 @@
       "canonical_url": "https://www.linkedin.com/jobs/view/4495084914",
       "detail_error": "PermissionError",
       "detail_attempted": true
+    },
+    "https://www.linkedin.com/jobs/view/4478044686": {
+      "title": "Data Modeling Speacialist",
+      "company": "Kotak Life",
+      "job_url": "https://www.linkedin.com/jobs/view/4478044686",
+      "date_posted": "2026-12-02",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Mumbai, Maharashtra, India",
+      "site": "linkedin",
+      "match_score": 0,
+      "tier": "stretch",
+      "matched_tags": [],
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": false,
+        "seniority": false,
+        "india": true
+      },
+      "reasons": [],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Seniority or equivalent scope needs review",
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-12-02T00:00:00+00:00",
+      "posted_evidence": "2026-12-02",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "e162f6d083b03057296cc133",
+      "first_seen": "2026-12-02T02:47:38.003853+00:00",
+      "last_seen": "2026-12-02T02:47:38.003853+00:00",
+      "posting_events": [
+        {
+          "value": "2026-12-02",
+          "url": "https://www.linkedin.com/jobs/view/4478044686",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4478044686"
+    },
+    "https://www.linkedin.com/jobs/view/4496711147": {
+      "title": "AVP/VP - Monitoring -Corporate Real Estate Financing-Bank",
+      "company": "The Premier Consultants ( Recruitment Company )",
+      "job_url": "https://www.linkedin.com/jobs/view/4496711147",
+      "date_posted": "2026-12-01",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Mumbai, Maharashtra, India",
+      "site": "linkedin",
+      "match_score": 0,
+      "tier": "stretch",
+      "matched_tags": [],
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": false,
+        "seniority": true,
+        "india": true
+      },
+      "reasons": [],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-12-01T00:00:00+00:00",
+      "posted_evidence": "2026-12-01",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "51625f1d4dc3e5bac485b4ae",
+      "first_seen": "2026-12-02T02:47:38.452374+00:00",
+      "last_seen": "2026-12-02T02:47:38.452374+00:00",
+      "posting_events": [
+        {
+          "value": "2026-12-01",
+          "url": "https://www.linkedin.com/jobs/view/4496711147",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4496711147",
+      "detail_error": "PermissionError",
+      "detail_attempted": true
+    },
+    "https://www.linkedin.com/jobs/view/4494846901": {
+      "title": "Senior Associate-Borrowing Base",
+      "company": "Acuity Analytics",
+      "job_url": "https://www.linkedin.com/jobs/view/4494846901",
+      "date_posted": "2026-12-01",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Gurugram, Haryana, India",
+      "site": "linkedin",
+      "match_score": 0,
+      "tier": "stretch",
+      "matched_tags": [],
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": false,
+        "seniority": false,
+        "india": true
+      },
+      "reasons": [],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Seniority or equivalent scope needs review",
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-12-01T00:00:00+00:00",
+      "posted_evidence": "2026-12-01",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "5313017f362992f205fce527",
+      "first_seen": "2026-12-02T02:47:38.868748+00:00",
+      "last_seen": "2026-12-02T02:47:38.868748+00:00",
+      "posting_events": [
+        {
+          "value": "2026-12-01",
+          "url": "https://www.linkedin.com/jobs/view/4494846901",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4494846901"
+    },
+    "https://www.linkedin.com/jobs/view/4494885013": {
+      "title": "Project Director - Business Consulting Risk - FS - CNS - RISK - PROCESS & CONTROLS - Mumbai",
+      "company": "EY",
+      "job_url": "https://www.linkedin.com/jobs/view/4494885013",
+      "date_posted": "2026-12-01",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Mumbai, Maharashtra, India",
+      "site": "linkedin",
+      "match_score": 0,
+      "tier": "stretch",
+      "matched_tags": [],
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": false,
+        "seniority": true,
+        "india": true
+      },
+      "reasons": [],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-12-01T00:00:00+00:00",
+      "posted_evidence": "2026-12-01",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "37b1eafdaaacbc879aabd088",
+      "first_seen": "2026-12-02T02:47:39.279854+00:00",
+      "last_seen": "2026-12-02T02:47:39.279854+00:00",
+      "posting_events": [
+        {
+          "value": "2026-12-01",
+          "url": "https://www.linkedin.com/jobs/view/4494885013",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4494885013",
+      "detail_error": "PermissionError",
+      "detail_attempted": true
+    },
+    "https://www.linkedin.com/jobs/view/4459961417": {
+      "title": "Team lead - Underwriting",
+      "company": "Consolidated Analytics",
+      "job_url": "https://www.linkedin.com/jobs/view/4459961417",
+      "date_posted": "2026-12-01",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Chennai, Tamil Nadu, India",
+      "site": "linkedin",
+      "match_score": 0,
+      "tier": "stretch",
+      "matched_tags": [],
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": false,
+        "seniority": false,
+        "india": true
+      },
+      "reasons": [],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Seniority or equivalent scope needs review",
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-12-01T00:00:00+00:00",
+      "posted_evidence": "2026-12-01",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "f55d31ae15d91cbdfcb3a156",
+      "first_seen": "2026-12-02T02:47:39.692791+00:00",
+      "last_seen": "2026-12-02T02:47:39.692791+00:00",
+      "posting_events": [
+        {
+          "value": "2026-12-01",
+          "url": "https://www.linkedin.com/jobs/view/4459961417",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4459961417"
+    },
+    "https://www.linkedin.com/jobs/view/4496633780": {
+      "title": "Data Science Architect (FinTech, Snowflake)",
+      "company": "Qubist Solutions LLC",
+      "job_url": "https://www.linkedin.com/jobs/view/4496633780",
+      "date_posted": "2026-12-01",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Bengaluru, Karnataka, India",
+      "site": "linkedin",
+      "match_score": 0,
+      "tier": "stretch",
+      "matched_tags": [],
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": false,
+        "seniority": false,
+        "india": true
+      },
+      "reasons": [],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Seniority or equivalent scope needs review",
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-12-01T00:00:00+00:00",
+      "posted_evidence": "2026-12-01",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "6741cf056075d5685629c49b",
+      "first_seen": "2026-12-02T02:47:40.102840+00:00",
+      "last_seen": "2026-12-02T02:47:40.102840+00:00",
+      "posting_events": [
+        {
+          "value": "2026-12-01",
+          "url": "https://www.linkedin.com/jobs/view/4496633780",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4496633780"
+    },
+    "https://www.linkedin.com/jobs/view/4496645827": {
+      "title": "Associate Consultant-Business Consulting Risk-OTHSolution-CNS-Risk-Process & Controls-Mumbai",
+      "company": "EY",
+      "job_url": "https://www.linkedin.com/jobs/view/4496645827",
+      "date_posted": "2026-12-01",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Mumbai, Maharashtra, India",
+      "site": "linkedin",
+      "match_score": 0,
+      "tier": "stretch",
+      "matched_tags": [],
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": false,
+        "seniority": false,
+        "india": true
+      },
+      "reasons": [],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Seniority or equivalent scope needs review",
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-12-01T00:00:00+00:00",
+      "posted_evidence": "2026-12-01",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "7ab2aba2739dd00a6579d2af",
+      "first_seen": "2026-12-02T02:47:40.516859+00:00",
+      "last_seen": "2026-12-02T02:47:40.516859+00:00",
+      "posting_events": [
+        {
+          "value": "2026-12-01",
+          "url": "https://www.linkedin.com/jobs/view/4496645827",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4496645827"
+    },
+    "https://www.linkedin.com/jobs/view/4496277073": {
+      "title": "Vice President, Credit Product Control",
+      "company": "Standard Chartered India",
+      "job_url": "https://www.linkedin.com/jobs/view/4496277073",
+      "date_posted": "2026-12-01",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Bengaluru East, Karnataka, India",
+      "site": "linkedin",
+      "match_score": 0,
+      "tier": "stretch",
+      "matched_tags": [],
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": false,
+        "seniority": true,
+        "india": true
+      },
+      "reasons": [],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-12-01T00:00:00+00:00",
+      "posted_evidence": "2026-12-01",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "f96cde3c6a77c15b98616de9",
+      "first_seen": "2026-12-02T02:47:40.927892+00:00",
+      "last_seen": "2026-12-02T02:47:40.927892+00:00",
+      "posting_events": [
+        {
+          "value": "2026-12-01",
+          "url": "https://www.linkedin.com/jobs/view/4496277073",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4496277073",
+      "detail_error": "PermissionError",
+      "detail_attempted": true
+    },
+    "https://www.linkedin.com/jobs/view/4497243276": {
+      "title": "Risk Consulting Associate-MAI",
+      "company": "Moody's Corporation",
+      "job_url": "https://www.linkedin.com/jobs/view/4497243276",
+      "date_posted": "2026-12-01",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Sadar, Uttar Pradesh, India",
+      "site": "linkedin",
+      "match_score": 0,
+      "tier": "stretch",
+      "matched_tags": [],
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": false,
+        "seniority": false,
+        "india": true
+      },
+      "reasons": [],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Seniority or equivalent scope needs review",
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-12-01T00:00:00+00:00",
+      "posted_evidence": "2026-12-01",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "0349621c13b3d94451e165e0",
+      "first_seen": "2026-12-02T02:47:41.336904+00:00",
+      "last_seen": "2026-12-02T02:47:41.336904+00:00",
+      "posting_events": [
+        {
+          "value": "2026-12-01",
+          "url": "https://www.linkedin.com/jobs/view/4497243276",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4497243276"
+    },
+    "https://www.linkedin.com/jobs/view/4480963522": {
+      "title": "Manager/Senior Manager - BTS",
+      "company": "Alvarez & Marsal",
+      "job_url": "https://www.linkedin.com/jobs/view/4480963522",
+      "date_posted": "2026-12-01",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Mumbai Metropolitan Region",
+      "site": "linkedin",
+      "match_score": 0,
+      "tier": "stretch",
+      "matched_tags": [],
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": false,
+        "seniority": true,
+        "india": false
+      },
+      "reasons": [],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-12-01T00:00:00+00:00",
+      "posted_evidence": "2026-12-01",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "79804b98c4fea1cae1e23dd8",
+      "first_seen": "2026-12-02T02:47:41.745908+00:00",
+      "last_seen": "2026-12-02T02:47:41.745908+00:00",
+      "posting_events": [
+        {
+          "value": "2026-12-01",
+          "url": "https://www.linkedin.com/jobs/view/4480963522",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4480963522",
+      "detail_error": "PermissionError",
+      "detail_attempted": true
+    },
+    "https://www.linkedin.com/jobs/view/4497212948": {
+      "title": "Senior Analyst, Enterprise Risk Analytics",
+      "company": "Synchrony",
+      "job_url": "https://www.linkedin.com/jobs/view/4497212948",
+      "date_posted": "2026-12-01",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Delhi, Delhi, India",
+      "site": "linkedin",
+      "match_score": 0,
+      "tier": "stretch",
+      "matched_tags": [],
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": false,
+        "seniority": false,
+        "india": true
+      },
+      "reasons": [],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Seniority or equivalent scope needs review",
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-12-01T00:00:00+00:00",
+      "posted_evidence": "2026-12-01",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "e585791055dd4d335920e712",
+      "first_seen": "2026-12-02T02:47:42.154973+00:00",
+      "last_seen": "2026-12-02T02:47:42.154973+00:00",
+      "posting_events": [
+        {
+          "value": "2026-12-01",
+          "url": "https://www.linkedin.com/jobs/view/4497212948",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4497212948"
+    },
+    "https://www.linkedin.com/jobs/view/4494887233": {
+      "title": "DataScience Architect (T-SQL, FinTech, Snowflake)",
+      "company": "Qubist Solutions LLC",
+      "job_url": "https://www.linkedin.com/jobs/view/4494887233",
+      "date_posted": "2026-12-01",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Bengaluru, Karnataka, India",
+      "site": "linkedin",
+      "match_score": 0,
+      "tier": "stretch",
+      "matched_tags": [],
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": false,
+        "seniority": false,
+        "india": true
+      },
+      "reasons": [
+        "sql"
+      ],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Seniority or equivalent scope needs review",
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-12-01T00:00:00+00:00",
+      "posted_evidence": "2026-12-01",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "1e05674e97defdc607a33357",
+      "first_seen": "2026-12-02T02:47:42.572960+00:00",
+      "last_seen": "2026-12-02T02:47:42.572960+00:00",
+      "posting_events": [
+        {
+          "value": "2026-12-01",
+          "url": "https://www.linkedin.com/jobs/view/4494887233",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4494887233"
+    },
+    "https://www.linkedin.com/jobs/view/4496775848": {
+      "title": "Sr. Analyst - GBS - R",
+      "company": "Bank of America",
+      "job_url": "https://www.linkedin.com/jobs/view/4496775848",
+      "date_posted": "2026-12-01",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Mumbai Metropolitan Region",
+      "site": "linkedin",
+      "match_score": 0,
+      "tier": "stretch",
+      "matched_tags": [],
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": false,
+        "seniority": false,
+        "india": false
+      },
+      "reasons": [],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Seniority or equivalent scope needs review",
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-12-01T00:00:00+00:00",
+      "posted_evidence": "2026-12-01",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "8b58bad9fdada5baeb090945",
+      "first_seen": "2026-12-02T02:47:42.983002+00:00",
+      "last_seen": "2026-12-02T02:47:42.983002+00:00",
+      "posting_events": [
+        {
+          "value": "2026-12-01",
+          "url": "https://www.linkedin.com/jobs/view/4496775848",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4496775848"
+    },
+    "https://www.linkedin.com/jobs/view/4464086717": {
+      "title": "Team Member - Gold Loan Audit - Visakhapatnam",
+      "company": "Aditya Birla Capital",
+      "job_url": "https://www.linkedin.com/jobs/view/4464086717",
+      "date_posted": "2026-12-01",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Andhra Pradesh, India",
+      "site": "linkedin",
+      "match_score": 0,
+      "tier": "stretch",
+      "matched_tags": [],
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": false,
+        "seniority": false,
+        "india": true
+      },
+      "reasons": [],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Seniority or equivalent scope needs review",
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-12-01T00:00:00+00:00",
+      "posted_evidence": "2026-12-01",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "103ecdb7642a4ee21e107b05",
+      "first_seen": "2026-12-02T02:47:43.390923+00:00",
+      "last_seen": "2026-12-02T02:47:43.390923+00:00",
+      "posting_events": [
+        {
+          "value": "2026-12-01",
+          "url": "https://www.linkedin.com/jobs/view/4464086717",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4464086717"
+    },
+    "https://www.linkedin.com/jobs/view/4496669970": {
+      "title": "Wealth Non-Financial Risk Management Lead Analyst - Vice President",
+      "company": "Citi",
+      "job_url": "https://www.linkedin.com/jobs/view/4496669970",
+      "date_posted": "2026-12-01",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Chennai, Tamil Nadu, India",
+      "site": "linkedin",
+      "match_score": 0,
+      "tier": "stretch",
+      "matched_tags": [],
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": false,
+        "seniority": true,
+        "india": true
+      },
+      "reasons": [],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-12-01T00:00:00+00:00",
+      "posted_evidence": "2026-12-01",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "af665fab47fa311a3c095c28",
+      "first_seen": "2026-12-02T02:47:43.799793+00:00",
+      "last_seen": "2026-12-02T02:47:43.799793+00:00",
+      "posting_events": [
+        {
+          "value": "2026-12-01",
+          "url": "https://www.linkedin.com/jobs/view/4496669970",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4496669970",
+      "detail_error": "PermissionError",
+      "detail_attempted": true
+    },
+    "https://www.linkedin.com/jobs/view/4496339255": {
+      "title": "Relationship Manager, Credit Delivery",
+      "company": "NatWest Group",
+      "job_url": "https://www.linkedin.com/jobs/view/4496339255",
+      "date_posted": "2026-11-30",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Gurugram, Haryana, India",
+      "site": "linkedin",
+      "match_score": 0,
+      "tier": "stretch",
+      "matched_tags": [],
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": false,
+        "seniority": false,
+        "india": true
+      },
+      "reasons": [],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Seniority or equivalent scope needs review",
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-11-30T00:00:00+00:00",
+      "posted_evidence": "2026-11-30",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "2ebedb750a4594f801b6812a",
+      "first_seen": "2026-12-02T02:47:44.208718+00:00",
+      "last_seen": "2026-12-02T02:47:44.208718+00:00",
+      "posting_events": [
+        {
+          "value": "2026-11-30",
+          "url": "https://www.linkedin.com/jobs/view/4496339255",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4496339255"
+    },
+    "https://www.linkedin.com/jobs/view/4496539398": {
+      "title": "Relationship Manager, Credit Delivery",
+      "company": "NatWest Group",
+      "job_url": "https://www.linkedin.com/jobs/view/4496539398",
+      "date_posted": "2026-11-30",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Gurugram, Haryana, India",
+      "site": "linkedin",
+      "match_score": 0,
+      "tier": "stretch",
+      "matched_tags": [],
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": false,
+        "seniority": false,
+        "india": true
+      },
+      "reasons": [],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Seniority or equivalent scope needs review",
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-11-30T00:00:00+00:00",
+      "posted_evidence": "2026-11-30",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "eb4b41581af404fd94b73df7",
+      "first_seen": "2026-12-02T02:47:44.616816+00:00",
+      "last_seen": "2026-12-02T02:47:44.616816+00:00",
+      "posting_events": [
+        {
+          "value": "2026-11-30",
+          "url": "https://www.linkedin.com/jobs/view/4496539398",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4496539398"
+    },
+    "https://www.linkedin.com/jobs/view/4496361634": {
+      "title": "Assistant manager- Alt Credit - Alternative Credit Phobos",
+      "company": "BNP Paribas",
+      "job_url": "https://www.linkedin.com/jobs/view/4496361634",
+      "date_posted": "2026-11-30",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Tamil Nadu, India",
+      "site": "linkedin",
+      "match_score": 0,
+      "tier": "stretch",
+      "matched_tags": [],
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": false,
+        "seniority": false,
+        "india": true
+      },
+      "reasons": [],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Seniority or equivalent scope needs review",
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-11-30T00:00:00+00:00",
+      "posted_evidence": "2026-11-30",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "3c64878b2e6ba05f4e9d6130",
+      "first_seen": "2026-12-02T02:47:45.042727+00:00",
+      "last_seen": "2026-12-02T02:47:45.042727+00:00",
+      "posting_events": [
+        {
+          "value": "2026-11-30",
+          "url": "https://www.linkedin.com/jobs/view/4496361634",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4496361634"
+    },
+    "https://www.linkedin.com/jobs/view/4496378759": {
+      "title": "Senior Lead Securities Quantitatives Analytics Specialist",
+      "company": "Wells Fargo",
+      "job_url": "https://www.linkedin.com/jobs/view/4496378759",
+      "date_posted": "2026-11-30",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Bengaluru, Karnataka, India",
+      "site": "linkedin",
+      "match_score": 0,
+      "tier": "stretch",
+      "matched_tags": [],
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": false,
+        "seniority": false,
+        "india": true
+      },
+      "reasons": [],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Seniority or equivalent scope needs review",
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-11-30T00:00:00+00:00",
+      "posted_evidence": "2026-11-30",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "70e7977ba5ebaa510f556bd7",
+      "first_seen": "2026-12-02T02:47:45.467735+00:00",
+      "last_seen": "2026-12-02T02:47:45.467735+00:00",
+      "posting_events": [
+        {
+          "value": "2026-11-30",
+          "url": "https://www.linkedin.com/jobs/view/4496378759",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4496378759"
+    },
+    "https://www.linkedin.com/jobs/view/4496339210": {
+      "title": "Securities Quantitative Analytics Senior Manager - Front Office Quant – Executive Director",
+      "company": "Wells Fargo",
+      "job_url": "https://www.linkedin.com/jobs/view/4496339210",
+      "date_posted": "2026-11-30",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Bengaluru, Karnataka, India",
+      "site": "linkedin",
+      "match_score": 0,
+      "tier": "stretch",
+      "matched_tags": [],
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": false,
+        "seniority": true,
+        "india": true
+      },
+      "reasons": [],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-11-30T00:00:00+00:00",
+      "posted_evidence": "2026-11-30",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "6dd7854ddecabf72473b1a05",
+      "first_seen": "2026-12-02T02:47:45.875755+00:00",
+      "last_seen": "2026-12-02T02:47:45.875755+00:00",
+      "posting_events": [
+        {
+          "value": "2026-11-30",
+          "url": "https://www.linkedin.com/jobs/view/4496339210",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4496339210",
+      "detail_error": "PermissionError",
+      "detail_attempted": true
+    },
+    "https://www.linkedin.com/jobs/view/4494521819": {
+      "title": "Engineering Manager - Data Science",
+      "company": "Motive",
+      "job_url": "https://www.linkedin.com/jobs/view/4494521819",
+      "date_posted": "2026-11-30",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Bengaluru East, Karnataka, India",
+      "site": "linkedin",
+      "match_score": 0,
+      "tier": "stretch",
+      "matched_tags": [],
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": false,
+        "seniority": false,
+        "india": true
+      },
+      "reasons": [],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Seniority or equivalent scope needs review",
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-11-30T00:00:00+00:00",
+      "posted_evidence": "2026-11-30",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "253c736c8e6c19523c3d1a11",
+      "first_seen": "2026-12-02T02:47:46.282750+00:00",
+      "last_seen": "2026-12-02T02:47:46.282750+00:00",
+      "posting_events": [
+        {
+          "value": "2026-11-30",
+          "url": "https://www.linkedin.com/jobs/view/4494521819",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4494521819"
+    },
+    "https://www.linkedin.com/jobs/view/4496358099": {
+      "title": "Corporate Banking Manager",
+      "company": "HSBC",
+      "job_url": "https://www.linkedin.com/jobs/view/4496358099",
+      "date_posted": "2026-11-30",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Gurugram, Haryana, India",
+      "site": "linkedin",
+      "match_score": 0,
+      "tier": "stretch",
+      "matched_tags": [],
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": false,
+        "seniority": false,
+        "india": true
+      },
+      "reasons": [],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Seniority or equivalent scope needs review",
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-11-30T00:00:00+00:00",
+      "posted_evidence": "2026-11-30",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "8be6576b66e4e982fa111703",
+      "first_seen": "2026-12-02T02:47:46.688837+00:00",
+      "last_seen": "2026-12-02T02:47:46.688837+00:00",
+      "posting_events": [
+        {
+          "value": "2026-11-30",
+          "url": "https://www.linkedin.com/jobs/view/4496358099",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4496358099"
+    },
+    "https://www.linkedin.com/jobs/view/4496312517": {
+      "title": "Business Analyst - Counter Party Credit Risk",
+      "company": "Luxoft India",
+      "job_url": "https://www.linkedin.com/jobs/view/4496312517",
+      "date_posted": "2026-11-30",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Bengaluru, Karnataka, India",
+      "site": "linkedin",
+      "match_score": 30,
+      "tier": "stretch",
+      "matched_tags": [
+        "Credit risk"
+      ],
+      "work_mode": "",
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": true,
+        "seniority": false,
+        "india": true
+      },
+      "reasons": [],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Seniority or equivalent scope needs review",
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-11-30T00:00:00+00:00",
+      "posted_evidence": "2026-11-30",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "e0d9db16b6f545c69c7ec332",
+      "first_seen": "2026-12-02T02:47:47.097828+00:00",
+      "last_seen": "2026-12-02T02:47:47.097828+00:00",
+      "posting_events": [
+        {
+          "value": "2026-11-30",
+          "url": "https://www.linkedin.com/jobs/view/4496312517",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4496312517"
+    },
+    "https://www.linkedin.com/jobs/view/4494519552": {
+      "title": "Associate Consultant, Sec Fin",
+      "company": "Northern Trust",
+      "job_url": "https://www.linkedin.com/jobs/view/4494519552",
+      "date_posted": "2026-11-30",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Bengaluru, Karnataka, India",
+      "site": "linkedin",
+      "match_score": 0,
+      "tier": "stretch",
+      "matched_tags": [],
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": false,
+        "seniority": false,
+        "india": true
+      },
+      "reasons": [],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Seniority or equivalent scope needs review",
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-11-30T00:00:00+00:00",
+      "posted_evidence": "2026-11-30",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "03a31878d7bd1922ed23f2ba",
+      "first_seen": "2026-12-02T02:47:47.504825+00:00",
+      "last_seen": "2026-12-02T02:47:47.504825+00:00",
+      "posting_events": [
+        {
+          "value": "2026-11-30",
+          "url": "https://www.linkedin.com/jobs/view/4494519552",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4494519552"
+    },
+    "https://www.linkedin.com/jobs/view/4494533112": {
+      "title": "RC FS-MS - EY COMPLY and RVS- US Regulatory Reporting BCM-Manager",
+      "company": "EY",
+      "job_url": "https://www.linkedin.com/jobs/view/4494533112",
+      "date_posted": "2026-11-30",
+      "requisition_id": "",
+      "valid_through": "",
+      "location": "Kolkata, West Bengal, India",
+      "site": "linkedin",
+      "match_score": 0,
+      "tier": "stretch",
+      "matched_tags": [],
+      "eligibility": "needs_review",
+      "gates": {
+        "domain": false,
+        "seniority": false,
+        "india": true
+      },
+      "reasons": [],
+      "supported_skill_matches": [],
+      "gaps": [
+        "Seniority or equivalent scope needs review",
+        "Candidate resume not supplied; personal fit and mandatory qualifications not assessed"
+      ],
+      "evidence_confidence": "limited",
+      "posted_at": "2026-11-30T00:00:00+00:00",
+      "posted_evidence": "2026-11-30",
+      "availability": "unverified",
+      "last_checked": null,
+      "check_note": "No live availability verification performed",
+      "fit_assessment": "candidate_profile_missing",
+      "id": "64c38713e0d9f04717f744fc",
+      "first_seen": "2026-12-02T02:47:47.913032+00:00",
+      "last_seen": "2026-12-02T02:47:47.913032+00:00",
+      "posting_events": [
+        {
+          "value": "2026-11-30",
+          "url": "https://www.linkedin.com/jobs/view/4494533112",
+          "source": "linkedin"
+        }
+      ],
+      "description_available": false,
+      "description_excerpt": "",
+      "canonical_url": "https://www.linkedin.com/jobs/view/4494533112"
     }
   },
   "board_coverage": {
@@ -460297,8 +461433,8 @@
     "linkedin:98": {
       "query": "ZS credit risk",
       "source": "linkedin",
-      "windows": 12,
-      "observations": 75,
+      "windows": 14,
+      "observations": 110,
       "seen": [
         "https://www.linkedin.com/jobs/view/4423620540",
         "https://www.linkedin.com/jobs/view/4423628386",
@@ -460308,16 +461444,20 @@
         "https://www.linkedin.com/jobs/view/4435899891",
         "https://www.linkedin.com/jobs/view/4452477548",
         "https://www.linkedin.com/jobs/view/4459228545",
+        "https://www.linkedin.com/jobs/view/4459961417",
         "https://www.linkedin.com/jobs/view/4463355696",
         "https://www.linkedin.com/jobs/view/4463358649",
         "https://www.linkedin.com/jobs/view/4463359485",
         "https://www.linkedin.com/jobs/view/4463365449",
         "https://www.linkedin.com/jobs/view/4463366433",
+        "https://www.linkedin.com/jobs/view/4464086717",
         "https://www.linkedin.com/jobs/view/4476038815",
         "https://www.linkedin.com/jobs/view/4476042638",
         "https://www.linkedin.com/jobs/view/4476046524",
         "https://www.linkedin.com/jobs/view/4477070508",
+        "https://www.linkedin.com/jobs/view/4478044686",
         "https://www.linkedin.com/jobs/view/4478377804",
+        "https://www.linkedin.com/jobs/view/4480963522",
         "https://www.linkedin.com/jobs/view/4482050508",
         "https://www.linkedin.com/jobs/view/4485384412",
         "https://www.linkedin.com/jobs/view/4486039594",
@@ -460343,6 +461483,9 @@
         "https://www.linkedin.com/jobs/view/4494479830",
         "https://www.linkedin.com/jobs/view/4494485928",
         "https://www.linkedin.com/jobs/view/4494499386",
+        "https://www.linkedin.com/jobs/view/4494519552",
+        "https://www.linkedin.com/jobs/view/4494521819",
+        "https://www.linkedin.com/jobs/view/4494533112",
         "https://www.linkedin.com/jobs/view/4494633339",
         "https://www.linkedin.com/jobs/view/4494676961",
         "https://www.linkedin.com/jobs/view/4494683718",
@@ -460350,6 +461493,9 @@
         "https://www.linkedin.com/jobs/view/4494697150",
         "https://www.linkedin.com/jobs/view/4494784580",
         "https://www.linkedin.com/jobs/view/4494798754",
+        "https://www.linkedin.com/jobs/view/4494846901",
+        "https://www.linkedin.com/jobs/view/4494885013",
+        "https://www.linkedin.com/jobs/view/4494887233",
         "https://www.linkedin.com/jobs/view/4494911035",
         "https://www.linkedin.com/jobs/view/4494913103",
         "https://www.linkedin.com/jobs/view/4494917596",
@@ -460373,10 +461519,25 @@
         "https://www.linkedin.com/jobs/view/4496023961",
         "https://www.linkedin.com/jobs/view/4496029812",
         "https://www.linkedin.com/jobs/view/4496040116",
-        "https://www.linkedin.com/jobs/view/4496042035"
+        "https://www.linkedin.com/jobs/view/4496042035",
+        "https://www.linkedin.com/jobs/view/4496277073",
+        "https://www.linkedin.com/jobs/view/4496312517",
+        "https://www.linkedin.com/jobs/view/4496339210",
+        "https://www.linkedin.com/jobs/view/4496339255",
+        "https://www.linkedin.com/jobs/view/4496358099",
+        "https://www.linkedin.com/jobs/view/4496361634",
+        "https://www.linkedin.com/jobs/view/4496378759",
+        "https://www.linkedin.com/jobs/view/4496539398",
+        "https://www.linkedin.com/jobs/view/4496633780",
+        "https://www.linkedin.com/jobs/view/4496645827",
+        "https://www.linkedin.com/jobs/view/4496669970",
+        "https://www.linkedin.com/jobs/view/4496711147",
+        "https://www.linkedin.com/jobs/view/4496775848",
+        "https://www.linkedin.com/jobs/view/4497212948",
+        "https://www.linkedin.com/jobs/view/4497243276"
       ],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00",
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00",
       "errors": {
         "linkedin": "response status code 429 (blocked: use a proxy)"
       }
@@ -460388,7 +461549,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "linkedin:100": {
       "query": "Tiger Analytics credit risk",
@@ -460397,7 +461558,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "linkedin:101": {
       "query": "LatentView Analytics credit risk",
@@ -460406,7 +461567,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "linkedin:102": {
       "query": "Genpact credit risk",
@@ -460415,7 +461576,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "linkedin:103": {
       "query": "TCS credit risk",
@@ -460424,7 +461585,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "linkedin:104": {
       "query": "Cognizant credit risk",
@@ -460433,7 +461594,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "linkedin:105": {
       "query": "Infosys credit risk",
@@ -460442,7 +461603,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "linkedin:106": {
       "query": "Wipro credit risk",
@@ -460451,7 +461612,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "linkedin:107": {
       "query": "Capgemini credit risk",
@@ -460460,7 +461621,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "linkedin:108": {
       "query": "IBM credit risk",
@@ -460469,7 +461630,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "linkedin:109": {
       "query": "Crowe credit risk",
@@ -460478,7 +461639,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "linkedin:110": {
       "query": "Tredence credit risk",
@@ -460487,7 +461648,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "linkedin:111": {
       "query": "SG Analytics credit risk",
@@ -460496,7 +461657,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "linkedin:112": {
       "query": "Acuity Analytics credit risk",
@@ -460505,7 +461666,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "linkedin:113": {
       "query": "Acies credit risk",
@@ -460514,7 +461675,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "linkedin:114": {
       "query": "Moody's credit risk",
@@ -460523,7 +461684,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "linkedin:115": {
       "query": "Fitch Group credit risk",
@@ -460532,7 +461693,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "linkedin:116": {
       "query": "S&P Global credit risk",
@@ -460541,7 +461702,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "linkedin:117": {
       "query": "CRISIL credit risk",
@@ -460550,7 +461711,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "linkedin:118": {
       "query": "ICRA credit risk",
@@ -460559,7 +461720,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "linkedin:119": {
       "query": "CARE Ratings credit risk",
@@ -460568,7 +461729,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "linkedin:120": {
       "query": "Experian credit risk",
@@ -460577,7 +461738,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "linkedin:121": {
       "query": "Equifax credit risk",
@@ -460586,7 +461747,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "linkedin:122": {
       "query": "TransUnion credit risk",
@@ -460595,7 +461756,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "linkedin:123": {
       "query": "FICO credit risk",
@@ -460604,7 +461765,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00"
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00"
     },
     "indeed:0": {
       "query": "credit risk",
@@ -462901,15 +464062,15 @@
       "note": "HTML discovery uses structured JobPosting data and observed links; unhandled dynamic portals are coverage gaps, not zero vacancies"
     }
   },
-  "observations": 30164,
+  "observations": 30189,
   "pass_finished": false,
   "paused_at": "2026-11-15T09:12:09.394080+00:00",
   "deferred_boards": {
     "linkedin": {
       "phase": 0,
       "query_index": 98,
-      "offset": 75,
-      "retry_not_before": "2026-12-01T03:20:17.852117+00:00",
+      "offset": 100,
+      "retry_not_before": "2026-12-02T03:47:57.953360+00:00",
       "reason": "HTTP 429; source deferred without blocking other sources"
     }
   },
