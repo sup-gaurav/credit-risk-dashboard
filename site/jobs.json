@@ -32294,8 +32294,8 @@
   },
   "freshness_policy": {
     "policy": "0_to_48_hours_only",
-    "evaluated_at": "2026-12-13T21:47:39.748993+00:00",
-    "cutoff": "2026-12-11T21:47:39.748993+00:00"
+    "evaluated_at": "2026-12-13T21:47:54.716965+00:00",
+    "cutoff": "2026-12-11T21:47:54.716965+00:00"
   },
   "coverage_scope": "All configured phases were attempted in order; see explicit source gaps. No new shortlist was published before the attempt pass finished.",
   "note": "Keyword and title rules are not personalized resume matching. Availability remains unverified unless independently established.",
