@@ -29701,11 +29701,14 @@
     "linkedin:99": {
       "query": "Fractal credit risk",
       "source": "linkedin",
-      "windows": 23,
-      "observations": 205,
+      "windows": 26,
+      "observations": 255,
       "seen": [
+        "https://www.linkedin.com/jobs/view/4406809578",
         "https://www.linkedin.com/jobs/view/4421670876",
         "https://www.linkedin.com/jobs/view/4423629414",
+        "https://www.linkedin.com/jobs/view/4423630376",
+        "https://www.linkedin.com/jobs/view/4423636089",
         "https://www.linkedin.com/jobs/view/4435101111",
         "https://www.linkedin.com/jobs/view/4446579522",
         "https://www.linkedin.com/jobs/view/4446587217",
@@ -29714,12 +29717,18 @@
         "https://www.linkedin.com/jobs/view/4446745215",
         "https://www.linkedin.com/jobs/view/4456325902",
         "https://www.linkedin.com/jobs/view/4466744552",
+        "https://www.linkedin.com/jobs/view/4468798624",
         "https://www.linkedin.com/jobs/view/4472946386",
+        "https://www.linkedin.com/jobs/view/4474332574",
         "https://www.linkedin.com/jobs/view/4477070508",
+        "https://www.linkedin.com/jobs/view/4478409386",
         "https://www.linkedin.com/jobs/view/4479059096",
+        "https://www.linkedin.com/jobs/view/4479092909",
         "https://www.linkedin.com/jobs/view/4480628073",
         "https://www.linkedin.com/jobs/view/4482467748",
         "https://www.linkedin.com/jobs/view/4483617477",
+        "https://www.linkedin.com/jobs/view/4485007304",
+        "https://www.linkedin.com/jobs/view/4485384412",
         "https://www.linkedin.com/jobs/view/4486067873",
         "https://www.linkedin.com/jobs/view/4486912676",
         "https://www.linkedin.com/jobs/view/4486917644",
@@ -29727,7 +29736,12 @@
         "https://www.linkedin.com/jobs/view/4487722254",
         "https://www.linkedin.com/jobs/view/4487840988",
         "https://www.linkedin.com/jobs/view/4490366521",
+        "https://www.linkedin.com/jobs/view/4491495251",
+        "https://www.linkedin.com/jobs/view/4493810353",
         "https://www.linkedin.com/jobs/view/4494687433",
+        "https://www.linkedin.com/jobs/view/4494945422",
+        "https://www.linkedin.com/jobs/view/4495227006",
+        "https://www.linkedin.com/jobs/view/4495598271",
         "https://www.linkedin.com/jobs/view/4495702721",
         "https://www.linkedin.com/jobs/view/4495773926",
         "https://www.linkedin.com/jobs/view/4495784429",
@@ -29764,23 +29778,57 @@
         "https://www.linkedin.com/jobs/view/4500421827",
         "https://www.linkedin.com/jobs/view/4500485532",
         "https://www.linkedin.com/jobs/view/4502061859",
+        "https://www.linkedin.com/jobs/view/4502072405",
         "https://www.linkedin.com/jobs/view/4502076358",
         "https://www.linkedin.com/jobs/view/4502089872",
         "https://www.linkedin.com/jobs/view/4502377370",
         "https://www.linkedin.com/jobs/view/4502415409",
+        "https://www.linkedin.com/jobs/view/4502429008",
+        "https://www.linkedin.com/jobs/view/4502506565",
         "https://www.linkedin.com/jobs/view/4502533920",
         "https://www.linkedin.com/jobs/view/4502916972",
+        "https://www.linkedin.com/jobs/view/4502924745",
+        "https://www.linkedin.com/jobs/view/4502933518",
+        "https://www.linkedin.com/jobs/view/4502937084",
+        "https://www.linkedin.com/jobs/view/4502941097",
+        "https://www.linkedin.com/jobs/view/4502955250",
         "https://www.linkedin.com/jobs/view/4502958711",
+        "https://www.linkedin.com/jobs/view/4503306360",
+        "https://www.linkedin.com/jobs/view/4503320772",
         "https://www.linkedin.com/jobs/view/4503333385",
+        "https://www.linkedin.com/jobs/view/4503436546",
         "https://www.linkedin.com/jobs/view/4503470743",
+        "https://www.linkedin.com/jobs/view/4503477671",
+        "https://www.linkedin.com/jobs/view/4503489733",
+        "https://www.linkedin.com/jobs/view/4503490713",
+        "https://www.linkedin.com/jobs/view/4503496208",
+        "https://www.linkedin.com/jobs/view/4503727064",
+        "https://www.linkedin.com/jobs/view/4503904160",
+        "https://www.linkedin.com/jobs/view/4503918992",
+        "https://www.linkedin.com/jobs/view/4503948665",
+        "https://www.linkedin.com/jobs/view/4503952468",
+        "https://www.linkedin.com/jobs/view/4503954378",
+        "https://www.linkedin.com/jobs/view/4503955381",
+        "https://www.linkedin.com/jobs/view/4503958286",
+        "https://www.linkedin.com/jobs/view/4503960262",
+        "https://www.linkedin.com/jobs/view/4503961214",
+        "https://www.linkedin.com/jobs/view/4503963021",
         "https://www.linkedin.com/jobs/view/4503969882",
+        "https://www.linkedin.com/jobs/view/4503970906",
         "https://www.linkedin.com/jobs/view/4503972803",
+        "https://www.linkedin.com/jobs/view/4503977791",
+        "https://www.linkedin.com/jobs/view/4503977955",
         "https://www.linkedin.com/jobs/view/4503987150",
+        "https://www.linkedin.com/jobs/view/4503990004",
+        "https://www.linkedin.com/jobs/view/4503996505",
+        "https://www.linkedin.com/jobs/view/4504127869",
         "https://www.linkedin.com/jobs/view/4504162341",
-        "https://www.linkedin.com/jobs/view/4504324033"
+        "https://www.linkedin.com/jobs/view/4504315668",
+        "https://www.linkedin.com/jobs/view/4504324033",
+        "https://www.linkedin.com/jobs/view/4504334839"
       ],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00",
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00",
       "errors": {
         "linkedin": "response status code 429 (blocked: use a proxy)"
       }
@@ -29792,7 +29840,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00"
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00"
     },
     "linkedin:101": {
       "query": "LatentView Analytics credit risk",
@@ -29801,7 +29849,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00"
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00"
     },
     "linkedin:102": {
       "query": "Genpact credit risk",
@@ -29810,7 +29858,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00"
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00"
     },
     "linkedin:103": {
       "query": "TCS credit risk",
@@ -29819,7 +29867,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00"
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00"
     },
     "linkedin:104": {
       "query": "Cognizant credit risk",
@@ -29828,7 +29876,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00"
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00"
     },
     "linkedin:105": {
       "query": "Infosys credit risk",
@@ -29837,7 +29885,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00"
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00"
     },
     "linkedin:106": {
       "query": "Wipro credit risk",
@@ -29846,7 +29894,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00"
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00"
     },
     "linkedin:107": {
       "query": "Capgemini credit risk",
@@ -29855,7 +29903,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00"
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00"
     },
     "linkedin:108": {
       "query": "IBM credit risk",
@@ -29864,7 +29912,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00"
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00"
     },
     "linkedin:109": {
       "query": "Crowe credit risk",
@@ -29873,7 +29921,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00"
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00"
     },
     "linkedin:110": {
       "query": "Tredence credit risk",
@@ -29882,7 +29930,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00"
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00"
     },
     "linkedin:111": {
       "query": "SG Analytics credit risk",
@@ -29891,7 +29939,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00"
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00"
     },
     "linkedin:112": {
       "query": "Acuity Analytics credit risk",
@@ -29900,7 +29948,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00"
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00"
     },
     "linkedin:113": {
       "query": "Acies credit risk",
@@ -29909,7 +29957,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00"
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00"
     },
     "linkedin:114": {
       "query": "Moody's credit risk",
@@ -29918,7 +29966,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00"
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00"
     },
     "linkedin:115": {
       "query": "Fitch Group credit risk",
@@ -29927,7 +29975,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00"
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00"
     },
     "linkedin:116": {
       "query": "S&P Global credit risk",
@@ -29936,7 +29984,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00"
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00"
     },
     "linkedin:117": {
       "query": "CRISIL credit risk",
@@ -29945,7 +29993,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00"
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00"
     },
     "linkedin:118": {
       "query": "ICRA credit risk",
@@ -29954,7 +30002,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00"
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00"
     },
     "linkedin:119": {
       "query": "CARE Ratings credit risk",
@@ -29963,7 +30011,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00"
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00"
     },
     "linkedin:120": {
       "query": "Experian credit risk",
@@ -29972,7 +30020,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00"
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00"
     },
     "linkedin:121": {
       "query": "Equifax credit risk",
@@ -29981,7 +30029,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00"
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00"
     },
     "linkedin:122": {
       "query": "TransUnion credit risk",
@@ -29990,7 +30038,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00"
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00"
     },
     "linkedin:123": {
       "query": "FICO credit risk",
@@ -29999,7 +30047,7 @@
       "observations": 0,
       "seen": [],
       "state": "deferred_rate_limit",
-      "retry_not_before": "2026-12-19T06:22:10.756894+00:00"
+      "retry_not_before": "2026-12-19T13:21:30.089872+00:00"
     },
     "indeed:0": {
       "query": "credit risk",
